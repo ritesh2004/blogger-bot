@@ -1,3 +1,6 @@
 [submodule "blogger-bot/blogger-ai-worker"]
 	path = blogger-bot/blogger-ai-worker
 	url = https://github.com/ritesh2004/blogger-ai-worker.git
+[submodule "blogger-ai-worker"]
+	path = blogger-ai-worker
+	url = https://github.com/ritesh2004/blogger-ai-worker.git
